@@ -1,0 +1,14 @@
+# Poetry файлы
+poetry.lock
+!poetry.lock  # если хотите коммитить lock-файл (рекомендуется для приложений)
+
+# Виртуальное окружение Poetry
+.venv/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Файлы на уровне пользователя
+*sources.txt*
