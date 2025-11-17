@@ -12,3 +12,6 @@ __pycache__/
 
 # Файлы на уровне пользователя
 *sources.txt*
+*.session
+*.env
+*texts.txt
